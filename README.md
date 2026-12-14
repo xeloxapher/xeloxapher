@@ -7,13 +7,13 @@ EASM engineer and cybersecurity enthusiast. By day I map what organisations expo
 - 🚩 Building [**Flagstart**](https://github.com/xeloxapher/flagstart), an open-source registration platform for CTFs and hackathons, used for the **HackDay CTF** and **Hack the World(s)**
 - 🛠️ Full-stack on the side: TypeScript, Next.js, PostgreSQL, Docker
 
-#### 🏴 Platforms
+#### 🏴 Training on
 
-<!-- Replace each <...> with your profile link, then uncomment.
-[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=111927)](<HTB_PROFILE_URL>)
-[![Root-Me](https://img.shields.io/badge/Root--Me-profile-FCB721?style=for-the-badge&logo=rootme&logoColor=white&labelColor=111927)](<ROOTME_PROFILE_URL>)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-profile-C11111?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=111927)](<THM_PROFILE_URL>)
--->
+<p>
+  <img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" />
+  <img src="https://img.shields.io/badge/Root--Me-111927?style=for-the-badge&logo=rootme&logoColor=FCB721" alt="Root-Me" />
+  <img src="https://img.shields.io/badge/TryHackMe-111927?style=for-the-badge&logo=tryhackme&logoColor=C11111" alt="TryHackMe" />
+</p>
 
 #### 🧰 Tech
 
