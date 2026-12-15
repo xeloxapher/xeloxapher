@@ -4,7 +4,7 @@ EASM engineer and cybersecurity enthusiast. By day I map what organisations expo
 
 - 🛡️ **EASM Engineer**: external attack surface management
 - 🎯 Currently working toward the **HTB CPTS** (Certified Penetration Testing Specialist)
-- 🚩 Building [**Flagstart**](https://github.com/xeloxapher/flagstart), an open-source registration platform for CTFs and hackathons, used for the **HackDay CTF** and **Hack the World(s)**
+- 🚩 Building **Flagstart**, a registration platform for CTFs and hackathons, used for the **HackDay CTF** and **Hack the World(s)**
 - 🛠️ Full-stack on the side: TypeScript, Next.js, PostgreSQL, Docker
 
 #### 🏴 Training on
